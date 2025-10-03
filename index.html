@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="todo-container">
+        <header>
+            <h1>Todo List</h1>
+        </header>
+
+        <form id="todo-form">
+            <input type="text" id="task-input" placeholder="Tambahkan tugas baru..." required>
+            <input type="date" id="date-input" required>
+            <button type="submit" class="add-btn">+</button>
+        </form>
+
+        <div class="controls">
+            <input type="text" id="filter-input" placeholder="Cari tugas...">
+            <button id="delete-all-btn">Hapus Semua</button>
+        </div>
+
+        <ul id="todo-list">
+            </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
